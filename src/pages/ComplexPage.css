@@ -1,0 +1,34 @@
+.mainBox{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.userBox {
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 800px;
+    background: #f0f4f0;
+    /*text-align: center;*/
+}
+.postBox {
+    width: 700px;
+    background: #8aa18a;
+    margin-bottom: 20px;
+    text-align: start;
+    padding: 20px;
+}
+
+.textStyle {
+    font-size: 26px;
+}
+
+.menuStyle {
+    display: flex;
+    gap: 40px;
+    font-weight: bold;
+}
