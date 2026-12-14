@@ -51,7 +51,6 @@ const ComplexPage = () => {   // оголошення сторінки пост�
                                     <ul key={comment.id}>
                                         <li>-{comment.body}</li>
                                     </ul>
-
                                 )
                             })}
                             </div>
