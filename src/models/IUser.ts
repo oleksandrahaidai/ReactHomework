@@ -1,4 +1,4 @@
- export interface IUser {
+ export interface IUser {   // типізація користувачів - оголошення та експорт інтерфейсу IUser, що визначає структуру об'єкт IUser
      id: number,
      name: string,
      username: string,

@@ -1,0 +1,7 @@
+/*стилізація Menu*/
+
+.menuStyle {
+    display: flex;
+    gap: 40px;
+    font-weight: bold;
+}

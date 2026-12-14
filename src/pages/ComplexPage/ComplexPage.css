@@ -1,4 +1,6 @@
-.mainBox{
+ /*стилізація ComplexPage*/
+
+ .mainBox{
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -6,14 +8,14 @@
 }
 
 .userBox {
-
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     width: 800px;
-    background: #f0f4f0;
-    /*text-align: center;*/
+    background: #aab3aa;
+    padding-top: 10px;
+    margin-bottom: 40px;
 }
 .postBox {
     width: 700px;
@@ -27,8 +29,3 @@
     font-size: 26px;
 }
 
-.menuStyle {
-    display: flex;
-    gap: 40px;
-    font-weight: bold;
-}
